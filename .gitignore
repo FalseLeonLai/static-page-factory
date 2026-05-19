@@ -1,0 +1,19 @@
+# Dependencies
+app/node_modules/
+
+# Build
+app/dist/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temp
+*.tmp
+*.log
